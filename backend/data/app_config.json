@@ -1,0 +1,8 @@
+{
+  "ai": {
+    "provider": "qianfan",
+    "api_key": "bce-v3/ALTAK-ptTfH2Ot98EC0hYW8ZpcD/338da530a50a8ed4b2c5ac14517843162e62efde",
+    "deepseek_key": "sk-15aeddf08a2b47b6ac6d15a476d08f90",
+    "custom_url": "https://api.deepseek.com"
+  }
+}
